@@ -16,6 +16,10 @@ To compile CCL, go to the directory where you installed it and type "make".
 
 # **How to contribute to CCL**
 
-We ask you that when you work on a modification on CCL, you do so by creating a git "branch". You can do this by going to the CCL directory in your computer and typing _git checkout -b nameofyourbranch_. This command will at the same time create the branch and switch to it. Now you can start your modifications. Once you are done and want to show us what you have done, you should do a commit: _git commit -m "some message about what you have done"_, and then push into the repository: _git push -u origin nameofyourbranch_.
+We ask you that when you work on a modification on CCL, you do so by creating a git "branch". You can do this by going to the CCL directory in your computer and typing _git checkout -b nameofyourbranch_. This command will at the same time create the branch and switch to it. 
+
+Now you can start your modifications. Once you are done and want to show us what you have done, you should do a commit: _git commit -m "some message about what you have done"_, and then push into the repository: _git push -u origin nameofyourbranch_. 
+
+Continue working on your branch and push your changes into the upstream branch. To only push changes from your current branch, you need to configure git as follows: _git config --global push.default current_.
 
 If you find something we have missed, please contribute by opening a github issue on this.
