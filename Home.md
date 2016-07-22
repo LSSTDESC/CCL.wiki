@@ -1,9 +1,20 @@
 Welcome to the CCL wiki!
 
+CCL is the Core Cosmology Library of LSST-DESC. This library provides us with cosmological predictions that we will be using to analyze the data coming from LSST. For example, for a given set of cosmological paramaters and survey properties, CCL can produce angular power spectra for clustering, lensing, etc.
+
 # **How to get started with CCL**
 
 To access the git repository for CCL, please link your github account to your confluence account. Go to the DESC confluence page http://confluence.slac.stanford.edu/display/LSSTDESC/home. Click on DESC People Database. Find your name, click on it and edit the information to add your github user.
 
 Ask the CCL admins (Joe Zuntz, David Alonso, Elisabeth Krause, Elisa Chisari) to be added to the github repo for CCL. 
 
-Clone the repository into your computer. Do "git clone 
+Clone the repository into your computer. Do "git clone git@github.com:DarkEnergyScienceCollaboration/CCL.git". 
+
+In order to compile CCL you need GSL. You can get GSL here: https://www.gnu.org/software/gsl/. To install it you need to  be the admin of your computer.
+
+To compile CCL, go to the directory where you installed it and type "make". 
+
+# **How to contribute to CCL **
+
+We ask you that when you work on a modification on CCL, you do so by creating a git "branch". You can do this by going to the CCL directory in your computer and typing _git checkout -b nameofyourbranch_. This command will at the same time create the branch and switch to it. Now you can start your modifications. Once you are done and want to show us what you have done, you should do a commit: _git commit -m "some message about what you have done"_, and then push into the repository: _git push_.
+
