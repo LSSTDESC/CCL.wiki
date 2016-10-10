@@ -1,9 +1,9 @@
 CCL units are documented in this page. If you are contributing to CCL, please follow the conventions we have adopted to avoid undesired bugs. 
 
-* [Distances] = Mpc/h
-* [Wavevector] = h/Mpc
-* [Mass] = M_sun/h
-* [Matter power spectrum] = (Mpc/h)^3
+* [Distances] = Mpc
+* [Wavevector] = Mpc
+* [Mass] = M_sun
+* [Matter power spectrum] = (Mpc)^3
 
 Some useful conversions are defined in _ccl_constants.h_.
 
