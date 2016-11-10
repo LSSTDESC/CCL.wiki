@@ -8,18 +8,39 @@ To access the git repository for CCL, please link your github account to your co
 
 Ask the CCL admins (Joe Zuntz, David Alonso, Elisabeth Krause, Elisa Chisari) to be added to the github repo for CCL. 
 
-Clone the repository into your computer. Do "git clone git@github.com:DarkEnergyScienceCollaboration/CCL.git". 
-
+Clone the repository into your computer. Do 
+````sh
+cd path/to/CCL/dir
+git clone git@github.com:DarkEnergyScienceCollaboration/CCL.git
+````
 In order to compile CCL you need GSL version 2-1. You can get GSL here: https://www.gnu.org/software/gsl/. To install it you need to  be the admin of your computer. You will also need FFTlog, which you can get here: http://www.fftw.org
 
 To compile CCL, go to the directory where you installed it and type "make". 
-
+````sh
+cd path/to/CCL/dir
+make
+````
+See also [[Known installation issues|Known-installation-issues]]
 # **How to contribute to CCL**
 
-We ask you that when you work on a modification on CCL, you do so by creating a git "branch". You can do this by going to the CCL directory in your computer and typing _git checkout -b nameofyourbranch_. This command will at the same time create the branch and switch to it. 
+We ask you that when you work on a modification on CCL, you do so by creating a git "branch". You can do this by going to the CCL directory in your computer and typing
+````sh
+git checkout -b nameofyourbranch
+````
+This command will at the same time create the branch and switch to it.
 
-Now you can start your modifications. Once you are done and want to show us what you have done, you should do a commit: _git commit -m "some message about what you have done"_, and then push into the repository: _git push -u origin nameofyourbranch_. 
-
-Continue working on your branch and push your changes into the upstream branch. To only push changes from your current branch, you need to configure git as follows: _git config --global push.default current_.
+Now you can start your modifications. Once you are done and want to show us what you have done, you should do a commit
+````sh
+git commit -m "some message about what you have done"
+````
+and then push into the repository
+```sh
+git push -u origin nameofyourbranch
+````
+Continue working on your branch and push your changes into the upstream branch. To only push changes from your current branch, you need to configure git as follows
+````sh
+git config --global push.default current
+````
+When you are done with your work, open a pull request.
 
 If you find something we have missed, please contribute by opening a github issue on this.
