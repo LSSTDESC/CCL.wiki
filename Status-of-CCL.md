@@ -10,3 +10,11 @@ In its current form, CCL has the following capabilities:
 6. Flexible photo-z model can be incorporated
 7. Predictions for the Halo Mass Function are incorporated
 8. 2D splines for non-linear power spectrum are implemented
+
+# Development
+
+1. Correlation functions (linking to FFTlog)
+2. Non-Limber capability
+3. Projected counts for (shape) noise
+4. Link to FAST-PT
+5. Photo-z model
