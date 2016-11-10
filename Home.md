@@ -44,3 +44,13 @@ git config --global push.default current
 When you are done with your work, open a pull request.
 
 If you find something we have missed, please contribute by opening a github issue on this.
+# Relation to CosmoLike/Cosmosis
+**CosmoSIS:** sampler, pipeline code, and collection of cosmology modules for inference with focus on flexibility
+
+**CosmoLike:** optimized pipeline for fast, high-precision multiprobe predictions with focus on internal consistency
+
+CCL is external to both these frameworks
+  * Learn from strengths and weaknesses of both
+  * Not replacing either of them, but can become part of each
+  * Lives in its own repository
+  * Designed to be independently useful however your WG decides to work
