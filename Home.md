@@ -43,7 +43,7 @@ git config --global push.default current
 ````
 When you are done with your work, open a pull request.
 
-If you find something we have missed, please contribute by opening a github issue on this.
+If you find something we have missed, please contribute by opening a [github issue](https://github.com/DarkEnergyScienceCollaboration/CCL/issues) on this.
 # Relation to CosmoLike/Cosmosis
 **CosmoSIS:** sampler, pipeline code, and collection of cosmology modules for inference with focus on flexibility
 
