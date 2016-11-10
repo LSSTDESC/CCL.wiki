@@ -4,7 +4,7 @@ In its current form, CCL has the following capabilities:
 2. Distances and growth function can be obtained.
 2. The cosmology can be passed to CLASS to produce matter power spectra (linear/nonlinear).
 3. Benchmarks from the Code Comparison project can be imported and CCL outputs can be cross-checked. This includes BBKS.
-..* Most unit tests from the Code Comparison project now pass with flying colours 
+  * Most unit tests from the Code Comparison project now pass with flying colours 
 4. Angular power spectra can be produced for clustering and lensing
 5. LSST fiducial specifications are incorporated
 6. Flexible photo-z model can be incorporated
