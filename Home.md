@@ -13,7 +13,7 @@ Clone the repository into your computer. Do
 cd path/to/CCL/dir
 git clone git@github.com:DarkEnergyScienceCollaboration/CCL.git
 ````
-In order to compile CCL you need GSL version 2-1. You can get GSL here: https://www.gnu.org/software/gsl/. To install it you need to  be the admin of your computer. You will also need FFTlog, which you can get here: http://www.fftw.org
+In order to compile CCL you need GSL version 2-1. You can get GSL here: https://www.gnu.org/software/gsl/. To install it you need to  be the admin of your computer. Also in the future, you will also need FFTlog, which you can get here: http://www.fftw.org
 
 To compile CCL, go to the directory where you installed it and type "make". 
 ````sh
