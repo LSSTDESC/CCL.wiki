@@ -4,3 +4,4 @@
 ````sh
 export LD_LIBRARY_PATH=/path/to/where/ccl/is/installed/lib:$LD_LIBRARY_PATH
 ````
+4. Some versions of GCC will need to change a flag in the Makefile from "*-Wpedantic*" to "**-pedantic.**"
