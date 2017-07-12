@@ -6,5 +6,4 @@
 export LD_LIBRARY_PATH=/path/to/where/ccl/is/installed/lib:$LD_LIBRARY_PATH
 ````
 5. If you are having issues with GSL versions linking, please try the following:
-````./configure CFLAGS="-I/usr/local/include" LDFLAGS="-L/usr/local/lib"
-````
+`./configure CFLAGS="-I/usr/local/include" LDFLAGS="-L/usr/local/lib"`
