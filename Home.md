@@ -1,12 +1,8 @@
 Welcome to the CCL wiki!
 
-CCL is the Core Cosmology Library of LSST-DESC. This library provides us with cosmological predictions that we will be using to analyze the data coming from LSST. For example, for a given set of cosmological paramaters and survey properties, CCL can produce angular power spectra for clustering, lensing, etc.
+CCL is the Core Cosmology Library of LSST-DESC. This library provides us with cosmological predictions that we will be using to analyze the data coming from LSST. For example, for a given set of cosmological paramaters and survey properties, CCL can produce angular power spectra and correlation functions for clustering, lensing, etc.
 
 # **How to get started with CCL**
-
-To access the git repository for CCL, please link your github account to your confluence account. Go to the DESC confluence page http://confluence.slac.stanford.edu/display/LSSTDESC/home. Click on DESC People Database. Find your name, click on it and edit the information to add your github user.
-
-Ask the CCL admins (Joe Zuntz, David Alonso, Elisabeth Krause, Elisa Chisari) to be added to the github repo for CCL. 
 
 Clone the repository into your computer. Do 
 ````sh
@@ -22,7 +18,8 @@ cd path/to/CCL/dir
 make
 make install
 ````
-See also [[Known installation issues|Known-installation-issues]]
+See also [[Known installation issues|Known-installation-issues]] and our extensive README, which tells you how to customize the installation.
+
 # **How to contribute to CCL**
 
 We ask you that when you work on a modification on CCL, you do so by creating a git "branch". You can do this by going to the CCL directory in your computer and typing
@@ -43,9 +40,11 @@ Continue working on your branch and push your changes into the upstream branch. 
 ````sh
 git config --global push.default current
 ````
-When you are done with your work, open a pull request.
+When you are done with your work, open a pull request. 
+For more details, including how to work with the Python wrapper, please see our CONTRIBUTE file in the repository.
 
 If you find something we have missed, please contribute by opening a [github issue](https://github.com/DarkEnergyScienceCollaboration/CCL/issues) on this.
+
 # Relation to CosmoLike/Cosmosis
 **CosmoSIS:** sampler, pipeline code, and collection of cosmology modules for inference with focus on flexibility
 
@@ -55,4 +54,4 @@ CCL is external to both these frameworks
   * Learn from strengths and weaknesses of both
   * Not replacing either of them, but can become part of each
   * Lives in its own repository
-  * Designed to be independently useful however your WG decides to work
+  * Designed to be independently useful however your team decides to work
