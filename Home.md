@@ -41,6 +41,7 @@ Continue working on your branch and push your changes into the upstream branch. 
 git config --global push.default current
 ````
 When you are done with your work, open a pull request. 
+
 For more details, including how to work with the Python wrapper, please see our CONTRIBUTE file in the repository.
 
 If you find something we have missed, please contribute by opening a [github issue](https://github.com/DarkEnergyScienceCollaboration/CCL/issues) on this.
