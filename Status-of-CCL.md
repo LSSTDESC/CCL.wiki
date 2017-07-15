@@ -10,10 +10,12 @@ In its current form, CCL has the following capabilities:
 6. Flexible photo-z model can be incorporated
 7. Predictions for the Halo Mass Function are incorporated
 8. 2D splines for non-linear power spectrum are implemented
+9. Correlation functions for clustering, lensing and galaxy-galaxy lensing.
 
 # Under development
 
-1. Correlation functions (linking to FFTlog)
+1. Power spectra from emulators 
 2. Non-Limber capability
 3. Link to FAST-PT
-4. Photo-z model
+
+and many other features listed in our open pull requests and github issues.
