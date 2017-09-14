@@ -1,10 +1,10 @@
 # To use the central installation of CCL at NERSC (not to install on your own). 
 1.  There is a central installation of CCL (now 0.2) at NERSC. To use it, one can run  
-    `source /global/common/cori/contrib/lsst/ccl/setupPyCCL.sh`,  
+    *   `source /global/common/cori/contrib/lsst/ccl/setupPyCCL.sh`,  
 which will load the required modules and set some path flags.   
 
 2.  Then we can compile, e.g., ./tests/ccl_sample_run.c by  
-`gcc -Wall -Wpedantic -g -I$CCL_NERSC_DIR/$CCL_NERSC_VER/include $CPPFLAGS -std=gnu99 -fPIC     tests/ccl_sample_run.c -o tests/ccl_sample_run -L$CCL_NERSC_DIR/$CCL_NERSC_VER/lib $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
+    *   `gcc -Wall -Wpedantic -g -I$CCL_NERSC_DIR/$CCL_NERSC_VER/include $CPPFLAGS -std=gnu99 -fPIC     tests/ccl_sample_run.c -o tests/ccl_sample_run -L$CCL_NERSC_DIR/$CCL_NERSC_VER/lib $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
 and run `./tests/ccl_sample_run`.
 
 
@@ -28,5 +28,5 @@ and add /path/you/choose to LDFLAGS and CPPFLAGS by (pay attention to the space 
     *   `export CPPFLAGS+=" -I/path/you/choose/include"`
 
 4.  Now you can compile your code calling CCL, e.g., ./tests/ccl_sample_run.c by   
-    *  `gcc -Wall -Wpedantic -g $CPPFLAGS -std=gnu99 -fPIC tests/ccl_sample_run.c -o tests/ccl_sample_run $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
+    *   `gcc -Wall -Wpedantic -g $CPPFLAGS -std=gnu99 -fPIC tests/ccl_sample_run.c -o tests/ccl_sample_run $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
     and run it.
