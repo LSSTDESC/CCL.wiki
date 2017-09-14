@@ -1,5 +1,5 @@
-# To use the central installation of CCL at NERSC (not to install on your own). 
-1.  There is a central installation of CCL (now 0.2) at NERSC. To use it, one can run  
+# To use the central installation of CCL on NERSC (not to install on your own). 
+1.  There is a central installation of CCL (now 0.2) on NERSC. To use it, one can run  
     * `source /global/common/cori/contrib/lsst/ccl/setupPyCCL.sh`   
  
     which will load the required modules and set some path flags.   
@@ -10,8 +10,8 @@
     and run `./tests/ccl_sample_run`.
 
 
-## To install CCL in a specific path at NERSC.
-1.  To install CCL on your own at NERSC, you can run the steps as follows (or put them in a script, e.g., CCL_setup.sh, and do `source CCL_setup.sh`)
+## To install CCL in a specific path on NERSC.
+1.  To install CCL on your own on NERSC, you can run the steps as follows (or put them in a script, e.g., CCL_setup.sh, and do `source CCL_setup.sh`)
     *   `module load gsl/2.1`
     *   `module load fftw`
     *   `module load swig`
