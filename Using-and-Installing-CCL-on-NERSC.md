@@ -1,4 +1,4 @@
-# To use the central installation of CCL on NERSC (not to install on your own). 
+## To use the central installation of CCL on NERSC (not to install on your own). 
 1.  There is a central installation of CCL (now 0.2) on NERSC. To use it, one can run  
     * `source /global/common/cori/contrib/lsst/ccl/setupPyCCL.sh`   
  
@@ -35,4 +35,4 @@
 
     and run it.
 
-### P.S. A script file of environment setup for developers to build CCL may be provided in future. 
+## P.S. A script file of environment setup for developers to build CCL may be provided in future. 
