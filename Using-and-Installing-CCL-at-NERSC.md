@@ -7,7 +7,7 @@
 2.  Then we can compile, e.g., ./tests/ccl_sample_run.c by  
     *   `gcc -Wall -Wpedantic -g -I$CCL_NERSC_DIR/$CCL_NERSC_VER/include $CPPFLAGS -std=gnu99 -fPIC     tests/ccl_sample_run.c -o tests/ccl_sample_run -L$CCL_NERSC_DIR/$CCL_NERSC_VER/lib $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
 
-and run `./tests/ccl_sample_run`.
+    and run `./tests/ccl_sample_run`.
 
 
 ## To install CCL in a specific path at NERSC.
@@ -26,7 +26,7 @@ and run `./tests/ccl_sample_run`.
 3.  Next, do the following to allow your compiled code to call CCL (or write to your .bashrc file):  
     *   `export LD_LIBRARY_PATH=/path/you/choose/lib:$LD_LIBRARY_PATH`.  
 
-and add /path/you/choose to LDFLAGS and CPPFLAGS by (pay attention to the space before -L)
+    and add /path/you/choose to LDFLAGS and CPPFLAGS by (pay attention to the space before -L)
     *   `export LDFLAGS+=" -L/path/you/choose/lib`
     *   `export CPPFLAGS+=" -I/path/you/choose/include"`
 
