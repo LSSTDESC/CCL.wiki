@@ -27,10 +27,12 @@
     *   `export LD_LIBRARY_PATH=/path/you/choose/lib:$LD_LIBRARY_PATH`.  
 
     and add /path/you/choose to LDFLAGS and CPPFLAGS by (pay attention to the space before -L)
-    *   `export LDFLAGS+=" -L/path/you/choose/lib`
+    *   `export LDFLAGS+=" -L/path/you/choose/lib`"
     *   `export CPPFLAGS+=" -I/path/you/choose/include"`
 
 4.  Now you can compile your code calling CCL, e.g., ./tests/ccl_sample_run.c by   
     *   `gcc -Wall -Wpedantic -g $CPPFLAGS -std=gnu99 -fPIC tests/ccl_sample_run.c -o tests/ccl_sample_run $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
 
     and run it.
+
+### P.S. A script file of environment setup for developers to build CCL may be provided in future. 
