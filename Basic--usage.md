@@ -19,10 +19,13 @@ where:
 * little `omega_x` means "Omega_x h^2"
 * `w0`: Dark energy eqn of state parameter
 * `wa`: Dark energy eqn of state parameter, time variation
-* `H0`: Hubble's constant in km/s/Mpc.
-* `h`: Hubble's constant divided by (100 km/s/Mpc).
+* `H0`: Hubble's constant in km/s/Mpc
+* `h`: Hubble's constant divided by (100 km/s/Mpc)
 * `A_s`: amplitude of the primordial PS
 * `n_s`: index of the primordial PS
+* `bcm_log10Mc`: log10 cluster mass, one of the parameters of the BCM model
+* `bcm_etab`: ejection radius parameter, one of the parameters of the BCM model
+* `bcm_ks`: wavenumber for the stellar profile, one of the parameters of the BCM model
 
 For some specific cosmologies you can also use functions **`ccl_parameters_create_flat_lcdm`**, **`ccl_parameters_create_flat_wcdm`**, **`ccl_parameters_create_flat_wacdm`**, **`ccl_parameters_create_lcdm`**, which automatically set some parameters. For more information, see file `include/ccl_core.c`.
 
