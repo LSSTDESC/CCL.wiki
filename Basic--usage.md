@@ -1,13 +1,13 @@
 This document contains basic information about used structures and functions. At the end of document is provided code which implements these basic functions (also in *tests/ccl_sample_run.c*). More information about CCL functions and implementation can be found in *doc/0000-ccl_note/0000-ccl_note.pdf*.
 
 ### Cosmological parameters
-Start by defining cosmological parameters defined in structure **`ccl_parameters`**. This structure (exact definition in `include/ccl_core.h`) contains densities of matter, parameters of dark energy (`w0`, `wa`), Hubble parameters, primordial power spectra, radiation parameters, derived parameters (`sigma_8`, `Omega_1`, `z_star`) and modified growth rate.
+Start by defining cosmological parameters defined in structure **`ccl_parameters`**. This structure (exact definition in `include/ccl_core.h`) contains densities of matter, parameters of dark energy (`w0`, `wa`), Hubble parameters, primordial power spectra, radiation parameters, derived parameters (`sigma_8`, `Omega_1`, `z_star`), parameters for the impact of baryons on the matter power spectrum (`bcm_log10Mc`, `bcm_etab`, `bcm_ks`, Schneider & Teyssier, 2015) and modified growth rate.
 
 You can initialize this structure through function **`ccl_parameters_create`** which returns object of type **`ccl_parameters`**.
 ```c
 ccl_parameters ccl_parameters_create(
 	double Omega_c, double Omega_b, double Omega_k, double Omega_n, double w0, double wa, double h,
-	double A_s, double n_s, int nz_mgrowth, double *zarr_mgrowth, double *dfarr_mgrowth
+	double A_s, double n_s, double bcm_log10Mc, double bcm_etab, double bcm_ks, int nz_mgrowth, double *zarr_mgrowth, double *dfarr_mgrowth
 );
 ```
 where:
