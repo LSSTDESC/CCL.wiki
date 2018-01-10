@@ -1,5 +1,5 @@
 ## To use the central installation of CCL on NERSC (not to install on your own). 
-1.  There is a central installation of CCL (now 0.2) on NERSC. To use it, one can run  
+1.  There is a central installation of CCL (now version 0.2) on NERSC. To use it, one can run  
     * `source /global/common/cori/contrib/lsst/ccl/setupPyCCL.sh`   
  
     which will load the required modules and set some path flags.   
@@ -8,6 +8,8 @@
     *   `gcc -Wall -Wpedantic -g -I$CCL_NERSC_DIR/$CCL_NERSC_VER/include $CPPFLAGS -std=gnu99 -fPIC     tests/ccl_sample_run.c -o tests/ccl_sample_run -L$CCL_NERSC_DIR/$CCL_NERSC_VER/lib $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
 
     and run `./tests/ccl_sample_run`.
+
+Note that the current central installed CCL on NERSC is of version 0.2. The package of version 0.2 can be obtained from `/global/common/cori/contrib/lsst/ccl/downloads/0.2.tar.gz`, where sample codes are provided. To use the latest version of CCL, one may follow the instructions below to install it on his own.
 
 
 ## To install CCL in a specific path on NERSC.
