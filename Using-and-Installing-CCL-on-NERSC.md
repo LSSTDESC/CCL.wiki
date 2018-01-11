@@ -16,6 +16,7 @@ Note that the current central installed CCL on NERSC is of version 0.2. The pack
 0.  If class is not installed already, do `python class_install.py`.
 
 1.  Load the necessary modules. You can run the steps as follows (or put them in a script, e.g., CCL_setup.sh, and do `source CCL_setup.sh`)
+    *.  `module swap PrgEnv-intel PrgEnv-gnu`
     *   `module load gsl/2.1`
     *   `module load fftw`
     *   `module load swig`
