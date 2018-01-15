@@ -21,6 +21,10 @@ h) Angular shear tomography correlation functions (\xi_+,\xi_-), 0.01 deg < thet
 
 were produced by several members of TJP through a code comparison project. The private webpage that gives further details can be accessed by DESC members [here](https://confluence.slac.stanford.edu/display/LSSTDESC/TJP+Code+Comparison). For e)-h), we used both analytic and binned redshift distributions.
 
-### Benchmarks for CMB lensing correlations - produced by Sukhdeep Singh.
+### Benchmarks for CMB lensing correlations
 
-### Benchmarks for the BCM model - produced by David Alonso.
+Produced by Sukhdeep Singh.
+
+### Benchmarks for the BCM model 
+
+Produced by David Alonso.
