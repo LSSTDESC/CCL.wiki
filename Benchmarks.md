@@ -35,5 +35,5 @@ Produced by David Alonso.
 
 ### Benchmarks for the 3d correlation function
 
-Produced by Tom Mclintock and Zilong Du.
-Uses models 1-3 CCL linear BBKS P(k) with z=0,1,2,3,4,5 and Ogata / hankel.py transform method (see CCL Note) to calculate xi(r). 
+Produced by John Ellison and Zilong Du using code from Tom McClintock to do a precise numerical P(k) -> xi(r) transform.
+Uses cosmology models 1-3 CCL non-linear Halofit P(k) with z=0,1,2,3,4,5 (see CCL Note). 
