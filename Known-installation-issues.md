@@ -7,3 +7,9 @@
 ````sh
 export LD_LIBRARY_PATH=/path/to/where/ccl/is/installed/lib:$LD_LIBRARY_PATH
 ````
+4. In some Mac systems, the angpow installation script might fail on the first run with the message
+````sh
+CMake Error: The source directory "CCL/angpow" does not appear to contain CMakeLists.txt.
+Specify --help for usage, or press the help button on the CMake GUI.
+````
+If this happens, try running it a second time.
