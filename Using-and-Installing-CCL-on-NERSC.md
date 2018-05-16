@@ -33,7 +33,7 @@ Note that the current central installed CCL on NERSC is of version 0.2. The pack
     *   `make`
     *   `make install`
 
-3.  Next, do the following to allow your compiled code to call CCL (or write to your .bashrc file):  
+3.  Next, do the following to allow your compiled code to call CCL (only need to do once, or write to your .bashrc file):  
     *   `export LD_LIBRARY_PATH=/path/you/choose/lib:$LD_LIBRARY_PATH`.  
 
     and add /path/you/choose to LDFLAGS and CPPFLAGS by (pay attention to the space before -L)
