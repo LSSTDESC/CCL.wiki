@@ -13,7 +13,7 @@ Note that the current central installed CCL on NERSC is of version 0.2. The pack
 
 
 ## To install CCL in a specific path on NERSC.
-0.  If class is not installed already, do 
+0.  If class is not installed already, do the following in your CCL installation package directory. 
 
     *   `export CFLAGS=-fPIC` 
     *   `export CRAYPE_LINK_TYPE=dynamic`
@@ -23,7 +23,7 @@ Note that the current central installed CCL on NERSC is of version 0.2. The pack
 1.  Load the necessary modules. You can run the steps as follows (or put them in a script, e.g., CCL_setup.sh, and do `source CCL_setup.sh`)
 
     *   `module load gsl/2.1`
-    *   `module load fftw`
+    *   `module load cray-fftw`
     *   `module load swig`
     *   `export LDFLAGS+="-L$GSL_DIR/lib -L$FFTW_DIR"`
     *   `export CPPFLAGS+="-I$GSL_DIR/include -I$FFTW_DIR/../include"`
