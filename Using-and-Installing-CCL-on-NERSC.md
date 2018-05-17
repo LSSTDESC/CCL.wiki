@@ -13,7 +13,7 @@ Note that the current central installed CCL on NERSC is of version 0.2. The pack
 
 
 ## To install CCL in a specific path on NERSC.
-0.  If class is not installed already, do the following in your CCL installation package directory. 
+0.  If class is not installed already (The last step needs to be done in CCL installation directory). 
 
     *   `export CFLAGS=-fPIC` 
     *   `export CRAYPE_LINK_TYPE=dynamic`
