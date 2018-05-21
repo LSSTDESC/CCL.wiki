@@ -40,8 +40,8 @@ Note that the current central installed CCL on NERSC is of version 0.2. The pack
     *   `export LDFLAGS+=" -L/path/you/choose/lib"`
     *   `export CPPFLAGS+=" -I/path/you/choose/include"`
 
-4.  Now you can compile your code calling CCL, e.g., ./tests/ccl_sample_run.c by   
-    *   `gcc -Wall -Wpedantic -g $CPPFLAGS -std=gnu99 -fPIC tests/ccl_sample_run.c -o tests/ccl_sample_run $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
+4.  Now you can compile your code calling CCL, e.g., ./examples/ccl_sample_run.c by   
+    *   `gcc -Wall -Wpedantic -g $CPPFLAGS -std=gnu99 -fPIC examples/ccl_sample_run.c -o tests/ccl_sample_run $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
 
     and run it.
 
