@@ -46,3 +46,14 @@ Note that the current central installed CCL on NERSC is of version 0.2. The pack
     and run it.
 
 ## P.S. A script file of environment setup for developers to build CCL may be provided in future. 
+
+## To Build the CCL Paper
+* `git clone https://github.com/LSSTDESC/CCL.git`
+* `cd CCL`
+* `git checkout ccl_paper`
+* `module load python/3.6-anaconda-4.4`
+* `module load latex`
+* `pip install --user mkauthlist`
+* `export MKAUTHLIST=$HOME/.local/cori/3.6-anaconda-4.4/bin/mkauthlist`
+* `cd doc/ccl_paper`
+* `make apj`
