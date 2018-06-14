@@ -35,10 +35,11 @@ Produced by David Alonso.
 
 The automated test for power spectrum emulation within CCL compares the smoothed simulated power spectra provided by the paper authors (Lawrence et al. ,2017) to the CCL output of the power spectrum via the emulator. This test corresponds to Figure 6 of the emulator paper, for a specific subset of the cosmologies: {1,3,5,6,8,10}. Other cosmologies are not allowed because CLASS fails when w(z) crosses -1 and we need the linear power spectrum from CLASS in general for sigma_8 computation.
 
-### Benchmarks for the Cosmic Emulator (with neutrinos)
+### Benchmarks for distances and power spectra in cosmologies with neutrinos
 
-The test compares the smoothed simulated power spectra provided by the paper authors to the CCL output of the 
-power spectrum via the emulator. This test corresponds to Figure 5 of the emulator paper, for a specific subset  of the cosmologies: {38,39,40,42}.
+These were produced by Danielle Leonard.
+
+In addition, the Cosmic Emulator also produces power spectra for cosmologies with neutrinos. The CCL test compares the smoothed simulated power spectra provided by the paper authors to the CCL output of the power spectrum via the emulator. This test corresponds to Figure 5 of the emulator paper, for a specific subset  of the cosmologies: {38,39,40,42}.
 
 ### Benchmarks for the halo mass function
 
