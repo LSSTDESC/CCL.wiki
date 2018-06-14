@@ -52,3 +52,9 @@ Produced by David Alonso with comparison against Jeremy Neveu's code.
 
 Produced by John Ellison and Zilong Du using code from Tom McClintock to do a precise numerical P(k) -> xi(r) transform.
 Uses cosmology models 1-3 CCL non-linear Halofit P(k) with z=0,1,2,3,4,5 (see CCL Note). 
+
+### Angpow & non-Limber benchmarks
+
+The computation of angular power spectra beyond the Limber approximation has been benchmarked against CCL's own outputs at the high multipole limit. For sufficiently high multipoles, the two methods for computing angular power spectra are required to agree within a certain tolerance. 
+
+The Angpow computation of angular power spectra is benchmarked on the CCL computation with high precision parameters. Externally, Angpow was produced and benchmarked against CLASS.
