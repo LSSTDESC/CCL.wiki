@@ -12,7 +12,7 @@ git clone git@github.com:DarkEnergyScienceCollaboration/CCL.git
 In order to compile CCL you need GSL version 2-1. You can get GSL here: https://www.gnu.org/software/gsl/. To install it you need to  be the admin of your computer. Also in the future, you will also need FFTW3, which you can get here: http://www.fftw.org.
 
 To compile CCL, go to the directory where you installed it and follow the instructions on the README. 
-See also [[Known installation issues|Known-installation-issues]] and our extensive README, which tells you how to customize the installation.
+See also [[Known installation issues|Known-installation-issues]] and our extensive README, which tells you how to customize the installation. Notice that the suggested installation procedure is different if you are planning on doing development for CCL.
 
 # **How to contribute to CCL**
 
