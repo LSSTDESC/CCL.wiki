@@ -44,6 +44,10 @@ power spectrum via the emulator. This test corresponds to Figure 5 of the emulat
 
 Produced by David Alonso.
 
+### Benchmarks for the Eisenstein & Hu power spectrum
+
+Produced by David Alonso with comparison against Jeremy Neveu's code.
+
 ### Benchmarks for the 3d correlation function
 
 Produced by John Ellison and Zilong Du using code from Tom McClintock to do a precise numerical P(k) -> xi(r) transform.
