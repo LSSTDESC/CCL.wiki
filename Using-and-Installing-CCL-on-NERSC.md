@@ -1,18 +1,27 @@
-## To use the central installation of CCL on NERSC (not to install on your own). 
-1.  There is a central installation of CCL (now version 0.2) on NERSC. To use it, one can run  
-    * `source /global/common/cori/contrib/lsst/ccl/setupPyCCL.sh`   
- 
-    which will load the required modules and set some path flags.   
+## To use the central installation of pyCCL at NERSC. 
+1.  Set up your environment:
+    * `source /global/common/software/lsst/common/miniconda/setup_current_python.sh`   
+  
+2.  Quick test to be sure things are set up correctly 
+You can check whether pyccl has been set up correctly by running `python -c "import pyccl"` and checking that no errors are returned.
 
-2.  Then we can compile, e.g., ./tests/ccl_sample_run.c by  
-    *   `gcc -Wall -Wpedantic -g -I$CCL_NERSC_DIR/$CCL_NERSC_VER/include $CPPFLAGS -std=gnu99 -fPIC     tests/ccl_sample_run.c -o tests/ccl_sample_run -L$CCL_NERSC_DIR/$CCL_NERSC_VER/lib $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
-
-    and run `./tests/ccl_sample_run`.
-
-Note that the current central installed CCL on NERSC is of version 0.2. The package of version 0.2 can be obtained from `/global/common/cori/contrib/lsst/ccl/downloads/0.2.tar.gz`, where sample codes are provided. To use the latest version of CCL, one may follow the instructions below to install it on his own.
+3. Run Example Notebooks
 
 
-## To install CCL in a specific path on NERSC.
+## To Build the CCL Paper
+* `git clone https://github.com/LSSTDESC/CCL.git`
+* `cd CCL`
+* `git checkout ccl_paper`
+* `module load python/3.6-anaconda-4.4`
+* `module load latex`
+* `pip install --user mkauthlist`
+* `export MKAUTHLIST=$HOME/.local/cori/3.6-anaconda-4.4/bin/mkauthlist`
+* `cd doc/ccl_paper`
+* `make apj`
+
+## C Library Installation
+These are old notes for building the C library.  Leaving this here for now.
+
 0.  If class is not installed already (The last step needs to be done in CCL installation directory). 
 
     *   `export CFLAGS=-fPIC` 
@@ -44,16 +53,3 @@ Note that the current central installed CCL on NERSC is of version 0.2. The pack
     *   `gcc -Wall -Wpedantic -g $CPPFLAGS -std=gnu99 -fPIC examples/ccl_sample_run.c -o examples/ccl_sample_run $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
 
     and run it.
-
-## P.S. A script file of environment setup for developers to build CCL may be provided in future. 
-
-## To Build the CCL Paper
-* `git clone https://github.com/LSSTDESC/CCL.git`
-* `cd CCL`
-* `git checkout ccl_paper`
-* `module load python/3.6-anaconda-4.4`
-* `module load latex`
-* `pip install --user mkauthlist`
-* `export MKAUTHLIST=$HOME/.local/cori/3.6-anaconda-4.4/bin/mkauthlist`
-* `cd doc/ccl_paper`
-* `make apj`
