@@ -24,6 +24,7 @@ You can check whether pyccl has been set up correctly by running `python -c "imp
            Replace $USER with your NERSC username, and $HOME with the full path to your NERSC $HOME directory (e.g `/global/homes/p/pjm43`)
 
       2. Open your notebook
+![](https://github.com/LSSTDESC/ComputingInfrastructure/blob/master/images/OpenNotebook.png)
 
       3. Change the kernel to `desc-stack`
 
