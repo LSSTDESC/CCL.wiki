@@ -6,6 +6,28 @@
 You can check whether pyccl has been set up correctly by running `python -c "import pyccl"` and checking that no errors are returned.
 
 3. Run Example Notebooks
+   * [Set up your NERSC account](https://confluence.slac.stanford.edu/display/LSSTDESC/Using+Jupyter-dev+at+NERSC) by adding DESC jupyter kernels to your environment.  This only needs to be done once.
+
+    `source /global/common/software/lsst/common/miniconda/kernels/setup.sh` 
+   * Clone the CCL repo to your NERSC $HOME directory
+
+    `git clone https://github.com/LSSTDESC/CCL.git`
+   * Start up jupyter-dev in your web browser.
+     1. Choose either 
+        * The simple notebook editor: [http://jupyter-dev.nersc.gov/](http://jupyter-dev.nersc.gov/) 
+        
+          OR
+        * The more full-featured JupyterLab available by pointing your browser to: 
+
+          `https://jupyter-dev.nersc.gov/user/$USER/lab/tree$HOME`
+
+           Replace $USER with your NERSC username, and $HOME with the full path to your NERSC $HOME directory (e.g `/global/homes/p/pjm43`)
+
+      2. Open your notebook
+
+      3. Change the kernel to `desc-stack`
+
+      4. Run your notebook
 
 
 ## To Build the CCL Paper
