@@ -27,6 +27,7 @@ You can check whether pyccl has been set up correctly by running `python -c "imp
 ![](https://github.com/LSSTDESC/ComputingInfrastructure/blob/master/images/OpenNotebook.png)
 
       3. Change the kernel to `desc-stack`
+![](https://github.com/LSSTDESC/ComputingInfrastructure/blob/master/images/JupyterKernel.png)
 
       4. Run your notebook
 
