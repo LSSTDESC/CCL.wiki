@@ -1,57 +1,64 @@
-CCL has automated tests in place which compare CCL outputs to a set of benchmarks. These are documented in the CCL note. Here, we list the benchmarks used and the contacts responsible for producing them.
+CCL has automated tests in place which compare CCL outputs to a set of benchmarks. These are documented in the CCL note. Here, we list the benchmarks used and the contacts responsible for producing them. All of the benchmark codes have been made available through the CCL repository in the folder: `CCL/tests/benchmark/codes`. A `README` in that same directory gives further details.
 
 ### Benchmarks from the Theory and Joint Probes (TJP) group Code Comparison
-Benchmarks for the following quantities: 
 
-a) Growth factor at z = 0,1,2,3,4,5.
+Benchmarks for the following quantities. The final files used specifically in the CCL checks were produced by David Alonso. The codes used for producing these files are released with the CCL repository as indicated below.
 
-b) Comoving radial distance [Mpc/h] at z = 0,1,2,3,4,5,
+a) Growth factor at z = 0,1,2,3,4,5. `growth_bm.py`
 
-c) Comoving radial distance [Mpc/h] and growth factor at z=10, 20, 50, 100, 200, 500, 1000
+b) Comoving radial distance [Mpc/h] at z = 0,1,2,3,4,5, `distances_bm.py`
 
-d) Linear matter power spectrum (from BBKS) [(Mpc/h)^3] at z = 0,2; 1.e-3 h/Mpc <= k <= 10, 10 bins/decade
+c) Comoving radial distance [Mpc/h] and growth factor at z=10, 20, 50, 100, 200, 500, 1000. `distances_hiz_bm.py` and `growth_hiz_bm.py`
 
-e) \sigma(M,z=0)
+d) Linear matter power spectrum (from BBKS) [(Mpc/h)^3] at z = 0,2; 1.e-3 h/Mpc <= k <= 10, 10 bins/decade. `bbks_bm.py`
 
-f) Projected galaxy clustering tomography power spectra, density term only (no magnification, RSD, etc.) with non-evolving linear bias b(z) = 1, 10 < l < 10000
+e) \sigma(M,z=0) `sigmaM_bm.py`
 
-g) Angular convergence tomography power spectra, leading order convergence term only (no magnification), 10 < l < 10000
+f) Projected galaxy clustering tomography power spectra, density term only (no magnification, RSD, etc.) with non-evolving linear bias b(z) = 1, 10 < l < 10000. Folder `cl_corr_bm`.
 
-h) Angular galaxy clustering tomography correlation function, 0.01 deg < theta < 5 deg, 5 bins/decade
+g) Angular convergence tomography power spectra, leading order convergence term only (no magnification), 10 < l < 10000. Folder `cl_corr_bm`.
 
-i) Angular shear tomography correlation functions (\xi_+,\xi_-), 0.01 deg < theta < 5 deg, 5 bins/decade
+h) Angular galaxy clustering tomography correlation function, 0.01 deg < theta < 5 deg, 5 bins/decade. Folder `cl_corr_bm`.
 
-All of these originated from a code-comparison project in which several members of TJP collaborated, comparing several codes. The private webpage that gives further details can be accessed by DESC members [here](https://confluence.slac.stanford.edu/display/LSSTDESC/TJP+Code+Comparison). For f)-i), both analytic and binned redshift distributions were used. The final files used specifically in the CCL checks were produced by David Alonso.
+i) Angular shear tomography correlation functions (\xi_+,\xi_-), 0.01 deg < theta < 5 deg, 5 bins/decade. Folder `cl_corr_bm`.
+
+All of these originated from a code-comparison project in which several members of TJP collaborated, comparing several codes. The private webpage that gives further details can be accessed by DESC members [here](https://confluence.slac.stanford.edu/display/LSSTDESC/TJP+Code+Comparison). For f)-i), both analytic and binned redshift distributions were used. 
 
 ### Benchmarks for CMB lensing correlations
 
-Produced by Sukhdeep Singh.
+Produced by Sukhdeep Singh: `cl_cmbl_bm.py`
 
 ### Benchmarks for the BCM model 
 
-Produced by David Alonso.
+Produced by David Alonso: `bcm_bm.c`
 
-### Benchmarks for the Cosmic Emulator (no neutrinos)
+### Benchmarks for the Cosmic Emulator 
 
-The automated test for power spectrum emulation within CCL compares the smoothed simulated power spectra provided by the paper authors (Lawrence et al. ,2017) to the CCL output of the power spectrum via the emulator. This test corresponds to Figure 6 of the emulator paper, for a specific subset of the cosmologies: {1,3,5,6,8,10}. Other cosmologies are not allowed because CLASS fails when w(z) crosses -1 and we need the linear power spectrum from CLASS in general for sigma_8 computation.
+The automated test for power spectrum emulation within CCL compares the smoothed simulated power spectra provided by the paper authors (Lawrence et al. ,2017, [arXiv version](https://arxiv.org/abs/1705.03388)) to the CCL output of the power spectrum via the emulator. 
 
-### Benchmarks for distances and power spectra in cosmologies with neutrinos
+There are two tests. The first, for cosmologies without massive neutrinos, corresponds to Figure 6 of the emulator paper, for a specific subset of the cosmologies: {1,3,5,6,8,10}. Other cosmologies are not allowed because CLASS fails when w(z) crosses -1 and we need the linear power spectrum from CLASS in general for sigma_8 computation.
 
-These were produced by Danielle Leonard.
+The second test is for cosmologies with massive neutrinos, corresponding to Figure 5 of the emulator paper, cosmologies: {38,39,40,42}. 
+
+The tables for the simulated power spectra were obtained directly from the authors of the emulator paper, and thus there is no benchmark code in this case.
+
+### Benchmarks for distances and power spectra in cosmologies with neutrinos.
+
+These were produced by Danielle Leonard: `create_hiz_curv_massnu_benchmark.ipynb`.
 
 In addition, the Cosmic Emulator also produces power spectra for cosmologies with neutrinos. The CCL test compares the smoothed simulated power spectra provided by the paper authors to the CCL output of the power spectrum via the emulator. This test corresponds to Figure 5 of the emulator paper, for a specific subset  of the cosmologies: {38,39,40,42}.
 
 ### Benchmarks for the halo mass function
 
-Produced by David Alonso.
+Produced by David Alonso: `mfunc_bm.py`
 
 ### Benchmarks for the Eisenstein & Hu power spectrum
 
-Produced by David Alonso with comparison against Jeremy Neveu's code.
+Produced by David Alonso with comparison against Jeremy Neveu's code: `ehpk_bm.py`
 
 ### Benchmarks for the 3d correlation function
 
-Produced by John Ellison and Zilong Du using code from Tom McClintock to do a precise numerical P(k) -> xi(r) transform.
+Produced by John Ellison and Zilong Du using code from Tom McClintock to do a precise numerical P(k) -> xi(r) transform: `3dcorr_benchmark.ipynb`.
 Uses cosmology models 1-3 CCL non-linear Halofit P(k) with z=0,1,2,3,4,5 (see CCL Note). 
 
 ### Angpow & non-Limber benchmarks
