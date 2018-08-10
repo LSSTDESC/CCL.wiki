@@ -4,7 +4,7 @@ CCL has automated tests in place which compare CCL outputs to a set of benchmark
 
 Benchmarks for the following quantities. The final files used specifically in the CCL checks were produced by David Alonso. The codes used for producing these files are released with the CCL repository as indicated below.
 
-a) Growth factor at z = 0,1,2,3,4,5. `growth_bm.py`
+a) Growth factor at z = 0,1,2,3,4,5. `growth_lowz_bm.py`
 
 b) Comoving radial distance [Mpc/h] at z = 0,1,2,3,4,5, `distances_bm.py`
 
@@ -24,6 +24,14 @@ i) Angular shear tomography correlation functions (\xi_+,\xi_-), 0.01 deg < thet
 
 All of these originated from a code-comparison project in which several members of TJP collaborated, comparing several codes. The private webpage that gives further details can be accessed by DESC members [here](https://confluence.slac.stanford.edu/display/LSSTDESC/TJP+Code+Comparison). For f)-i), both analytic and binned redshift distributions were used. 
 
+### Additional benchmarks for distances and growth function
+The benchmarks for distances and growth function for the whole redshift range from 0.01 to 1000 and for cosmologies with massive neutrinos were produced by Tilman Tröster:
+ * Growth function: `growth_allz.py`
+ * Comoving radial distances and distance moduli, including models with massive neutrinos: `create_CLASS_distance_benchmarks.ipynb`
+
+Independent distance benchmarks using `astropy` for cosmologies with massive neutrinos were created by Danielle Leonard: `multiple_neutrino_distances.ipynb`
+These benchmarks require relaxing the tolerance to 1e-3 because `astropy` relies on an approximation for the neutrino phase-space integral. The `CLASS` benchmarks do not suffer from this approximation and are used for the plots in the paper. 
+
 ### Benchmarks for CMB lensing correlations
 
 Produced by Sukhdeep Singh: `cl_cmbl_bm.py`
@@ -41,10 +49,6 @@ There are two tests. The first, for cosmologies without massive neutrinos, corre
 The second test is for cosmologies with massive neutrinos, corresponding to Figure 5 of the emulator paper, cosmologies: {38,39,40,42}. 
 
 The tables for the simulated power spectra were obtained directly from the authors of the emulator paper, and thus there is no benchmark code in this case.
-
-### Benchmarks for distances and power spectra in cosmologies with neutrinos.
-
-These were produced by Danielle Leonard: `create_hiz_curv_massnu_benchmark.ipynb`.
 
 In addition, the Cosmic Emulator also produces power spectra for cosmologies with neutrinos. The CCL test compares the smoothed simulated power spectra provided by the paper authors to the CCL output of the power spectrum via the emulator. This test corresponds to Figure 5 of the emulator paper, for a specific subset  of the cosmologies: {38,39,40,42}.
 
