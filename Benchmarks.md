@@ -2,7 +2,7 @@ CCL has automated tests in place which compare CCL outputs to a set of benchmark
 
 ### Benchmarks from the Theory and Joint Probes (TJP) group Code Comparison
 
-Benchmarks for the following quantities. The final files used specifically in the CCL checks were produced by David Alonso. The codes used for producing these files are released with the CCL repository as indicated below.
+Benchmarks for the following quantities. The final files used specifically in the CCL checks were produced by David Alonso (@damonge). The codes used for producing these files are released with the CCL repository as indicated below.
 
 a) Growth factor at z = 0,1,2,3,4,5. `growth_lowz_bm.py`
 
@@ -25,20 +25,20 @@ i) Angular shear tomography correlation functions (\xi_+,\xi_-), 0.01 deg < thet
 All of these originated from a code-comparison project in which several members of TJP collaborated, comparing several codes. The private webpage that gives further details can be accessed by DESC members [here](https://confluence.slac.stanford.edu/display/LSSTDESC/TJP+Code+Comparison). For f)-i), both analytic and binned redshift distributions were used. 
 
 ### Additional benchmarks for distances and growth function
-The benchmarks for distances and growth function for the whole redshift range from 0.01 to 1000 and for cosmologies with massive neutrinos were produced by Tilman Tröster:
+The benchmarks for distances and growth function for the whole redshift range from 0.01 to 1000 and for cosmologies with massive neutrinos were produced by Tilman Tröster (@tilmantroester):
  * Growth function: `growth_allz.py`
  * Comoving radial distances and distance moduli, including models with massive neutrinos: `create_CLASS_distance_benchmarks.ipynb`
 
-Independent distance benchmarks using `astropy` for cosmologies with massive neutrinos were created by Danielle Leonard: `multiple_neutrino_distances.ipynb`
+Independent distance benchmarks using `astropy` for cosmologies with massive neutrinos were created by Danielle Leonard (@c-d-leonard): `multiple_neutrino_distances.ipynb`
 These benchmarks require relaxing the tolerance to 1e-3 because `astropy` relies on an approximation for the neutrino phase-space integral. The `CLASS` benchmarks do not suffer from this approximation and are used for the plots in the paper. 
 
 ### Benchmarks for CMB lensing correlations
 
-Produced by Sukhdeep Singh: `cl_cmbl_bm.py`
+Produced by Sukhdeep Singh (@sukhdeep1989): `cl_cmbl_bm.py`
 
 ### Benchmarks for the BCM model 
 
-Produced by David Alonso: `bcm_bm.c`
+Produced by David Alonso (@damonge): `bcm_bm.c`
 
 ### Benchmarks for the Cosmic Emulator 
 
@@ -54,15 +54,15 @@ In addition, the Cosmic Emulator also produces power spectra for cosmologies wit
 
 ### Benchmarks for the halo mass function
 
-Produced by David Alonso: `mfunc_bm.py`
+Produced by David Alonso (@damonge): `mfunc_bm.py`
 
 ### Benchmarks for the Eisenstein & Hu power spectrum
 
-Produced by David Alonso with comparison against Jeremy Neveu's code: `ehpk_bm.py`
+Produced by David Alonso (@damonge) with comparison against Jeremy Neveu's (@jeremyneveu) code: `ehpk_bm.py`
 
 ### Benchmarks for the 3d correlation function
 
-Produced by John Ellison and Zilong Du using code from Tom McClintock to do a precise numerical P(k) -> xi(r) transform: `3dcorr_benchmark.ipynb`.
+Produced by John Ellison (@ellison-j) and Zilong Du (@zdu863) using code from Tom McClintock (@tmcclintock) to do a precise numerical P(k) -> xi(r) transform: `3dcorr_benchmark.ipynb`.
 Uses cosmology models 1-3 CCL non-linear Halofit P(k) with z=0,1,2,3,4,5 (see CCL Note). 
 
 ### Angpow & non-Limber benchmarks
