@@ -70,3 +70,9 @@ Uses cosmology models 1-3 CCL non-linear Halofit P(k) with z=0,1,2,3,4,5 (see CC
 The computation of angular power spectra beyond the Limber approximation has been benchmarked against CCL's own outputs at the high multipole limit. For sufficiently high multipoles, the two methods for computing angular power spectra are required to agree within a certain tolerance. 
 
 The Angpow computation of angular power spectra is benchmarked on the CCL computation with high precision parameters. Externally, Angpow was produced and benchmarked against CLASS.
+
+### Benchmarks for the halo model power spectrum
+
+We benchmark the computation of the halo model power spectrum using CCL to generate linear matter power spectra, and then using those power spectra to generate the halo model prediction for the non-linear power spectrum outside CCL.
+
+Produced by David Alonso (@damonge): `halomod_bm.py`
