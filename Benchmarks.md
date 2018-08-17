@@ -76,3 +76,9 @@ The Angpow computation of angular power spectra is benchmarked on the CCL comput
 We benchmark the computation of the halo model power spectrum using CCL to generate linear matter power spectra, and then using those power spectra to generate the halo model prediction for the non-linear power spectrum outside CCL.
 
 Produced by David Alonso (@damonge): `halomod_bm.py`
+
+### Benchmarks for the power spectrum calculation with multiple massive neutrinos
+
+We benchmark the computation of the linear and non-linear power spectrum with CLASS via CCL against the same quantities produced directly via CLASS. This serves to tests the accuracy of CCL's matter power spectrum splines in the case of multiple massive neutrinos and to ensure relevant parameters are being passed correctly to CLASS.
+
+Produced by Danielle Leonard (@c-d-leonard): from CLASS ini files model1_pk_nu.ini, model2_pk_nu.ini, and model3_pk_nu.ini
