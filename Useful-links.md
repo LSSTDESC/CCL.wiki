@@ -10,4 +10,6 @@ We have many [examples](https://github.com/LSSTDESC/CCL/tree/master/examples) of
 
 You can also find useful documentation in the [readthedocs page](https://ccl.readthedocs.io/en/latest/).
 
+CCL predictions are benchmarked against independent codes, all of which are listed [here](https://github.com/LSSTDESC/CCL/wiki/Benchmarks).
+
 If you find something that doesn't work for you, leave us an issue [here](https://github.com/LSSTDESC/CCL/issues).
