@@ -14,4 +14,6 @@ Specify --help for usage, or press the help button on the CMake GUI.
 ````
 If this happens, try running it a second time.
 
-5. In some Mac systems, depending on the XCode version of the C/C++ compiler, you can get a compilation error. For a proposed solution, see [here](https://github.com/LSSTDESC/CCL/issues/379#issuecomment-391456284). 
+5. In some Mac systems, depending on the XCode version of the C/C++ compiler, you can get a compilation error. For a proposed solution, see [here](https://github.com/LSSTDESC/CCL/issues/379#issuecomment-391456284).
+
+6. If using a `sudo make install` for the C library and attempting to install the developer Python library, it may be necessary to include a `sudo` for your chosen Python installation. 
