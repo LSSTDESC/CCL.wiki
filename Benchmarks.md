@@ -82,3 +82,12 @@ Produced by David Alonso (@damonge): `halomod_bm.py`
 We benchmark the computation of the linear and non-linear power spectrum with CLASS via CCL against the same quantities produced directly via CLASS. This serves to tests the accuracy of CCL's matter power spectrum splines in the case of multiple massive neutrinos and to ensure relevant parameters are being passed correctly to CLASS.
 
 Produced by Danielle Leonard (@c-d-leonard): from CLASS ini files `model1_pk_nu.ini`, `model2_pk_nu.ini`, and `model3_pk_nu.ini`.
+
+
+### Benchmarks for the GGL correlation function and angular power spectrum
+
+We benchmark the computation of the galaxy-galaxy lensing angular power spectrum and correlation function. We use one of the fiducial cosmologies described in the paper. Specifically, we compute the galaxy-galaxy lensing angular power spectrum for lenses in bin 1 and shapes in bin 2 of the code comparison set up, both in the analytic and binned cases. For the correlation function, we only benchmark the analytic case.
+
+To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.py`, edit the string for the CCL directory and choose between the analytic and histogram cases. Then run by typing `python myggl.py` in the terminal.
+
+Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`. 
