@@ -91,3 +91,12 @@ We benchmark the computation of the galaxy-galaxy lensing angular power spectrum
 To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.py`, edit the string for the CCL directory and choose between the analytic and histogram cases. Then run by typing `python myggl.py` in the terminal.
 
 Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`. 
+
+
+### Benchmarks for the CMB lensing cross-correlation with galaxy positions
+
+We benchmark the computation of the CMB lensing angular cross-power spectrum with galaxy positions. We use one of the fiducial cosmologies described in the paper. Specifically, we compute this g x CMB lensing angular power spectrum for lenses in bin 1 and bin 2 for both the analytic and binned N(z) cases. 
+
+To run these benchmarks, find the file `gCMBlensing_benchmark.py` and run it by typing `python gCMBlensing_benchmark.py` in the terminal.
+
+Produced by Sukhdeep Singh (@sukhdeep1989) with small modifications from Elisa Chisari (@elisachisari): `gCMBlensing_benchmark.py`. 
