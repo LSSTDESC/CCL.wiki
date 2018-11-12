@@ -88,9 +88,11 @@ Produced by Danielle Leonard (@c-d-leonard): from CLASS ini files `model1_pk_nu.
 
 We benchmark the computation of the galaxy-galaxy lensing angular power spectra for all bin combinations in the code comparison set-up, for both analytic and histogram n(z).
 
-To run these benchmarks, download and install CosmoLSS from github:
+To run these benchmarks, download CosmoLSS from github:
 
 https://github.com/sjoudaki/cosmolss
+
+Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files.
 
 I will add a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
 
@@ -109,9 +111,11 @@ Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`.
 
 We benchmark the computation of the intrinsic alignment angular power spectra entering cosmic shear and GGL for all bin combinations in the code comparison set-up, for both analytic and histogram n(z).
 
-To run these benchmarks, download and install CosmoLSS from github:
+To run these benchmarks, download CosmoLSS from github:
 
 https://github.com/sjoudaki/cosmolss
+
+Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files.
 
 I will add a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
 
