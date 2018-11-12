@@ -94,7 +94,7 @@ https://github.com/sjoudaki/cosmolss
 
 Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files.
 
-I will add a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
+I will upload this tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
 
 Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
@@ -117,7 +117,7 @@ https://github.com/sjoudaki/cosmolss
 
 Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files.
 
-I will add a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
+I will upload this tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
 
 Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
