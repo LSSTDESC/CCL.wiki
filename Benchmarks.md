@@ -86,7 +86,7 @@ Produced by Danielle Leonard (@c-d-leonard): from CLASS ini files `model1_pk_nu.
 
 ### Benchmarks for the GGL angular power spectra
 
-We benchmark the computation of the galaxy-galaxy lensing angular power spectra for all bin combinations in the code comparison set-up, for both analytic and histogram N(z).
+We benchmark the computation of the galaxy-galaxy lensing angular power spectra for all bin combinations in the code comparison set-up, for both analytic and histogram n(z).
 
 To run these benchmarks, download and install CosmoLSS from github:
 
@@ -107,7 +107,7 @@ Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`.
 
 ### Benchmarks for the IA angular power spectra (intrinsic-intrinsic, shear-intrinsic, galaxy-intrinsic)
 
-We benchmark the computation of the intrinsic alignment angular power spectra entering cosmic shear and GGL for all bin combinations in the code comparison set-up, for both analytic and histogram N(z).
+We benchmark the computation of the intrinsic alignment angular power spectra entering cosmic shear and GGL for all bin combinations in the code comparison set-up, for both analytic and histogram n(z).
 
 To run these benchmarks, download and install CosmoLSS from github:
 
