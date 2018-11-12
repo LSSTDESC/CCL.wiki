@@ -92,11 +92,11 @@ To run these benchmarks, download CosmoLSS from github:
 
 https://github.com/sjoudaki/cosmolss
 
-Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files.
+Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files. 
 
-I will upload this tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
+In addition, a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files will soon become available through the CCL repository. 
 
-Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
+In preparation by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
 ### Benchmarks for the GGL correlation function
 
@@ -117,10 +117,7 @@ https://github.com/sjoudaki/cosmolss
 
 Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files.
 
-I will upload this tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
-
-Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
-
+In preparation by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
 ### Benchmarks for the CMB lensing cross-correlation with galaxy positions and shapes
 
