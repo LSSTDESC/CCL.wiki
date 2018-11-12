@@ -117,6 +117,8 @@ https://github.com/sjoudaki/cosmolss
 
 Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files.
 
+In addition, a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files will soon become available through the CCL repository. 
+
 In preparation by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
 ### Benchmarks for the CMB lensing cross-correlation with galaxy positions and shapes
