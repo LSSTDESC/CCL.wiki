@@ -92,7 +92,7 @@ To run these benchmarks, download and install CosmoLSS from github:
 
 https://github.com/sjoudaki/cosmolss
 
-I will add a tailored version using the specific analytic and histogram n(z), and directly spits out the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
+I will add a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
 
 Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
@@ -113,7 +113,7 @@ To run these benchmarks, download and install CosmoLSS from github:
 
 https://github.com/sjoudaki/cosmolss
 
-I will add a tailored version using the specific analytic and histogram n(z), and directly spits out the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
+I will add a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files soon. The code also outputs the correlation functions if we wish to benchmark that as well.
 
 Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
