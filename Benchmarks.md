@@ -101,10 +101,10 @@ To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.
 Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`. 
 
 
-### Benchmarks for the CMB lensing cross-correlation with galaxy positions
+### Benchmarks for the CMB lensing cross-correlation with galaxy positions and shapes
 
-We benchmark the computation of the CMB lensing angular cross-power spectrum with galaxy positions. We use one of the fiducial cosmologies described in the paper. Specifically, we compute this g x CMB lensing angular power spectrum for lenses in bin 1 and bin 2 for both the analytic and binned N(z) cases. 
+We benchmark the computation of the CMB lensing angular cross-power spectrum with galaxy positions and shapes. We use one of the fiducial cosmologies described in the paper. Specifically, we compute these cross-angular power spectrum for lenses in bin 1 and bin 2 for both the analytic and binned N(z) cases. 
 
-To run these benchmarks, find the file `gCMBlensing_benchmark.py` and run it by typing `python gCMBlensing_benchmark.py` in the terminal.
+To run these benchmarks, find the file `cl_cmblx_bm.py` and run it by typing `python cl_cmblx_bm.py` in the terminal.
 
-Produced by Sukhdeep Singh (@sukhdeep1989) with small modifications from Elisa Chisari (@elisachisari): `gCMBlensing_benchmark.py`. 
+Produced by Sukhdeep Singh (@sukhdeep1989) with small modifications from David Alonso (@damonge) and Elisa Chisari (@elisachisari): `cl_cmblx_bm.py`. 
