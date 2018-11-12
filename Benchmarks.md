@@ -88,9 +88,11 @@ Produced by Danielle Leonard (@c-d-leonard): from CLASS ini files `model1_pk_nu.
 
 We benchmark the computation of the galaxy-galaxy lensing angular power spectra for all bin combinations in the code comparison set-up, for both analytic and histogram N(z).
 
-To run these benchmarks, ...
+To run these benchmarks, download and install CosmoLSS from github (will add a modified version using the specific analytic and histogram n(z), and directly spits out the benchmark files soon):
 
-Produced by Shahab Joudaki (@sjoudaki): `filename.x`. 
+https://github.com/sjoudaki/cosmolss
+
+Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
 ### Benchmarks for the GGL correlation function
 
