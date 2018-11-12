@@ -88,9 +88,11 @@ Produced by Danielle Leonard (@c-d-leonard): from CLASS ini files `model1_pk_nu.
 
 We benchmark the computation of the galaxy-galaxy lensing angular power spectra for all bin combinations in the code comparison set-up, for both analytic and histogram N(z).
 
-To run these benchmarks, download and install CosmoLSS from github (will add a modified version using the specific analytic and histogram n(z), and directly spits out the benchmark files soon):
+To run these benchmarks, download and install CosmoLSS from github:
 
 https://github.com/sjoudaki/cosmolss
+
+I will add a tailored version using the specific analytic and histogram n(z), and directly spits out the benchmark files soon.
 
 Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
@@ -101,6 +103,19 @@ We benchmark the computation of the galaxy-galaxy lensing angular power spectrum
 To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.py`, edit the string for the CCL directory and choose between the analytic and histogram cases. Then run by typing `python myggl.py` in the terminal.
 
 Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`. 
+
+
+### Benchmarks for the angular power spectra with intrinsic alignments (intrinsic-intrinsic, shear-intrinsic, galaxy-intrinsic)
+
+We benchmark the computation of the intrinsic alignment angular power spectra entering cosmic shear and GGL for all bin combinations in the code comparison set-up, for both analytic and histogram N(z).
+
+To run these benchmarks, download and install CosmoLSS from github:
+
+https://github.com/sjoudaki/cosmolss
+
+I will add a tailored version using the specific analytic and histogram n(z), and directly spits out the benchmark files soon.
+
+Produced by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
 
 ### Benchmarks for the CMB lensing cross-correlation with galaxy positions and shapes
