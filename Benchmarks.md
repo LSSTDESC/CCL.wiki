@@ -105,7 +105,7 @@ To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.
 Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`. 
 
 
-### Benchmarks for the angular power spectra with intrinsic alignments (intrinsic-intrinsic, shear-intrinsic, galaxy-intrinsic)
+### Benchmarks for the IA angular power spectra (intrinsic-intrinsic, shear-intrinsic, galaxy-intrinsic)
 
 We benchmark the computation of the intrinsic alignment angular power spectra entering cosmic shear and GGL for all bin combinations in the code comparison set-up, for both analytic and histogram N(z).
 
