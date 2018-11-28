@@ -46,11 +46,9 @@ The automated test for power spectrum emulation within CCL compares the smoothed
 
 There are two tests. The first, for cosmologies without massive neutrinos, corresponds to Figure 6 of the emulator paper, for a specific subset of the cosmologies: {1,3,5,6,8,10}. Other cosmologies are not allowed because CLASS fails when w(z) crosses -1 and we need the linear power spectrum from CLASS in general for sigma_8 computation.
 
-The second test is for cosmologies with massive neutrinos, corresponding to Figure 5 of the emulator paper, cosmologies: {38,39,40,42}. 
+In addition, the Cosmic Emulator also produces power spectra for cosmologies with neutrinos. The CCL test compares the smoothed simulated power spectra provided by the paper authors to the CCL output of the power spectrum via the emulator. This test corresponds to Figure 5 of the emulator paper, for a specific subset  of the cosmologies: {38,39,40,42}.
 
 The tables for the simulated power spectra were obtained directly from the authors of the emulator paper, and thus there is no benchmark code in this case.
-
-In addition, the Cosmic Emulator also produces power spectra for cosmologies with neutrinos. The CCL test compares the smoothed simulated power spectra provided by the paper authors to the CCL output of the power spectrum via the emulator. This test corresponds to Figure 5 of the emulator paper, for a specific subset  of the cosmologies: {38,39,40,42}.
 
 ### Benchmarks for the halo mass function
 
@@ -102,7 +100,7 @@ In preparation by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`.
 
 We benchmark the computation of the galaxy-galaxy lensing angular power spectrum and correlation function for the combination of lenses in bin 1 and shapes in bin 2. We use one of the fiducial cosmologies described in the paper. Specifically, we compute the galaxy-galaxy lensing angular power spectrum for lenses in bin 1 and shapes in bin 2 of the code comparison set up, both in the analytic and binned cases. For the correlation function, we only benchmark the analytic case.
 
-To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.py`, edit the string for the CCL directory and choose between the analytic and histogram cases. Then run by typing `python myggl.py` in the terminal.
+To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.py`, edit the string for the CCL directory and choose between the analytic and histogram cases. Then run by typing `python myggl.py` in the terminal. Notice this will also produce files for the corresponding angular power spectra.
 
 Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`. 
 
