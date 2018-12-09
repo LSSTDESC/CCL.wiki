@@ -83,7 +83,7 @@ Produced by Danielle Leonard (@c-d-leonard): from CLASS ini files `model1_pk_nu.
 
 ### Benchmarks for galaxy clustering, galaxy-galaxy lensing, and cosmic shear angular power spectra and correlation functions including intrinsic alignments (3x2pt)
 
-We self-consistency benchmark the computation of the angular power spectra and correlation functions for galaxy clustering, galaxy-galaxy lensing, and cosmic shear including intrinsic alignments for all bin combinations in the code comparison set-up, for both analytic and histogram n(z). In other words, this includes the terms galaxy-galaxy (gg), galaxy-shear (gG), galaxy-intrinsic (gI), shear-shear (GG), shear-intrinsic (GI), intrinsic-intrinsic (II), galaxy-total (gG+gI), and total-total (GG+GI+II). For these benchmarks, we have assumed an IA amplitude A = 1. 
+We fully and self-consistently benchmark the computation of the angular power spectra and correlation functions for galaxy clustering, galaxy-galaxy lensing, and cosmic shear including intrinsic alignments for all bin combinations in the code comparison set-up, for both analytic and histogram n(z). In other words, this includes the terms galaxy-galaxy (gg), galaxy-shear (gG), galaxy-intrinsic (gI), shear-shear (GG), shear-intrinsic (GI), intrinsic-intrinsic (II), galaxy-total (gG+gI), and total-total (GG+GI+II). For these benchmarks, we have assumed an IA amplitude A = 1, and galaxy bias b = 1. 
 
 To run these benchmarks, download CosmoLSS from github:
 
@@ -94,9 +94,9 @@ Please make sure that you have installed Intel Fortran 14 or higher. To compile 
 
 In preparation by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz'. 
 
-### Benchmarks for the GGL correlation function
+### Additional benchmarks for the GGL correlation function
 
-We benchmark the computation of the galaxy-galaxy lensing angular power spectrum and correlation function for the combination of lenses in bin 1 and shapes in bin 2. We use one of the fiducial cosmologies described in the paper. Specifically, we compute the galaxy-galaxy lensing angular power spectrum for lenses in bin 1 and shapes in bin 2 of the code comparison set up, both in the analytic and binned cases. For the correlation function, we only benchmark the analytic case.
+We provide additional benchmarks for the computation of the galaxy-galaxy lensing angular power spectrum and correlation function for the combination of lenses in bin 1 and shapes in bin 2. We use one of the fiducial cosmologies described in the paper. Specifically, we compute the galaxy-galaxy lensing angular power spectrum for lenses in bin 1 and shapes in bin 2 of the code comparison set up, both in the analytic and binned cases. For the correlation function, we only benchmark the analytic case.
 
 To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.py`, edit the string for the CCL directory and choose between the analytic and histogram cases. Then run by typing `python myggl.py` in the terminal. Notice this will also produce files for the corresponding angular power spectra.
 
