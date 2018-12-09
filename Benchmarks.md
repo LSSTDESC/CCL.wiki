@@ -81,20 +81,18 @@ We benchmark the computation of the linear and non-linear power spectrum with CL
 
 Produced by Danielle Leonard (@c-d-leonard): from CLASS ini files `model1_pk_nu.ini`, `model2_pk_nu.ini`, and `model3_pk_nu.ini`.
 
+### Benchmarks for galaxy clustering, galaxy-galaxy lensing, and cosmic shear angular power spectra and correlation functions including intrinsic alignments (3x2pt)
 
-### Benchmarks for the GGL angular power spectra
-
-We benchmark the computation of the galaxy-galaxy lensing angular power spectra for all bin combinations in the code comparison set-up, for both analytic and histogram n(z).
+We self-consistency benchmark the computation of the angular power spectra and correlation functions for galaxy clustering, galaxy-galaxy lensing, and cosmic shear including intrinsic alignments for all bin combinations in the code comparison set-up, for both analytic and histogram n(z). In other words, this includes the terms galaxy-galaxy (gg), galaxy-shear (gG), galaxy-intrinsic (gI), shear-shear (GG), shear-intrinsic (GI), intrinsic-intrinsic (II), galaxy-total (gG+gI), and total-total (GG+GI+II). For these benchmarks, we have assumed an IA amplitude A = 1. 
 
 To run these benchmarks, download CosmoLSS from github:
 
-https://github.com/sjoudaki/cosmolss
+https://github.com/sjoudaki/CosmoLSS_CCLbenchmarking
 
-Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files. 
+Please make sure that you have installed Intel Fortran 14 or higher. To compile the code, enter the directory "cosmolss_cclbenchmarking/source", type "make clean", then "make". Then go back to the main directory (i.e. "cd .."), type "./cosmomc testcclbenchmarking.ini". This will generate all of the benchmarking files for the analytic redshift distributions. For the histogram case, enter "cosmolss_cclbenchmarking/source" again, and type
+"cp CosmoLSS_cclbenchmarking_histo.f90 CosmoLSS.f90". Now, type "make", then go back to the main directory ("cd .."), and type "./cosmomc testcclbenchmarking.ini". This now generates all of the benchmarking files for the histogram redshift distributions. For completeness, the downloaded tarball contains all of the benchmark files used in the unit tests and python notebook.
 
-In addition, a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files will soon become available through the CCL repository. 
-
-In preparation by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
+In preparation by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz'. 
 
 ### Benchmarks for the GGL correlation function
 
@@ -104,20 +102,6 @@ To run these benchmarks, unzip the files in `ggl_benchmarks.zip`. Within `myggl.
 
 Produced by Elisa Chisari (@elisachisari): `ggl_benchmarks.zip`. 
 
-
-### Benchmarks for the IA angular power spectra (intrinsic-intrinsic, shear-intrinsic, galaxy-intrinsic)
-
-We benchmark the computation of the intrinsic alignment angular power spectra entering cosmic shear and GGL for all bin combinations in the code comparison set-up, for both analytic and histogram n(z).
-
-To run these benchmarks, download CosmoLSS from github:
-
-https://github.com/sjoudaki/cosmolss
-
-Go to "your CosmoLSS directory"/source, type make clean, then make. Go back to the main directory, type ./cosmomc cclbenchmarking.ini. The code then produces the benchmark files.
-
-In addition, a tailored version which uses our specific analytic and histogram n(z), and directly outputs the benchmark files will soon become available through the CCL repository. 
-
-In preparation by Shahab Joudaki (@sjoudaki): `cosmolss_cclbenchmarking.tar.gz`. 
 
 ### Benchmarks for the CMB lensing cross-correlation with galaxy positions and shapes
 
