@@ -65,7 +65,7 @@ Uses cosmology models 1-3 CCL non-linear Halofit P(k) with z=0,1,2,3,4,5 (see CC
 
 ### Benchmarks for the redshift-space correlation functions
 
-We benchmark the redshift-space correlation functions against the calulation from CosmoMAD (https://github.com/damonge/CosmoMAD) using the power spectrum P(k) from CCL which is fed into CosmoMAD.
+We benchmark the redshift-space correlation functions against the calculation from CosmoMAD (https://github.com/damonge/CosmoMAD) using the power spectrum P(k) from CCL which is fed into CosmoMAD.
 Produced by John Ellison (@ellison-j) and Zilong Du (@zdu863): `RSD_benchmark.py`
 
 
