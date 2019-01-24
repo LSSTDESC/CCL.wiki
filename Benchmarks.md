@@ -63,6 +63,12 @@ Produced by David Alonso (@damonge) with comparison against Jeremy Neveu's (@jer
 Produced by John Ellison (@ellison-j) and Zilong Du (@zdu863) using code from Tom McClintock (@tmcclintock) to do a precise numerical P(k) -> xi(r) transform: `3dcorr_benchmark.ipynb`.
 Uses cosmology models 1-3 CCL non-linear Halofit P(k) with z=0,1,2,3,4,5 (see CCL Note). 
 
+### Benchmarks for the redshift-space correlation functions
+
+We benchmark the redshift-space correlation functions against the calulation from CosmoMAD (https://github.com/damonge/CosmoMAD) using the power spectrum P(k) from CCL which is fed into CosmoMAD.
+Produced by John Ellison (@ellison-j) and Zilong Du (@zdu863): `RSD_benchmark.py`
+
+
 ### Angpow & non-Limber benchmarks
 
 The computation of angular power spectra beyond the Limber approximation has been benchmarked against CCL's own outputs at the high multipole limit. For sufficiently high multipoles, the two methods for computing angular power spectra are required to agree within a certain tolerance. 
