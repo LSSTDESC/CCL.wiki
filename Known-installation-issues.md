@@ -19,3 +19,5 @@ If this happens, try running it a second time.
 6. If using a `sudo make install` for the C library and attempting to install the developer Python library, it may be necessary to include a `sudo` for your chosen Python installation. 
 
 7. If you are building CCL using a conda environment, be mindful of the known issues documented [here](https://github.com/LSSTDESC/CCL/issues/548).
+
+8. For some Mac installs, headers for homebrew have been moved, resulting in an error of `fatal error: 'stdio.h' file not found` while attempting to install CLASS. This can be resolved with the command: `sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /`, which will install all the required headers into `/usr/include`.
