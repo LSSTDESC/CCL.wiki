@@ -1,4 +1,4 @@
-CCL has automated tests in place which compare CCL outputs to a set of benchmarks. These are documented in the CCL note. Here, we list the benchmarks used and the contacts responsible for producing them. All of the benchmark codes have been made available through the CCL repository in the folder: `CCL/tests/benchmark/codes`. A `README` in that same directory gives further details.
+CCL has automated tests in place which compare CCL outputs to a set of benchmarks. These are documented in the CCL note. Here, we list the benchmarks used and the contacts responsible for producing them. All of the benchmark codes have been made available through the CCL repository in the folder: `CCL/benchmarks/data/codes`. A `README` in that same directory gives further details.
 
 ### Benchmarks from the Theory and Joint Probes (TJP) group Code Comparison
 
