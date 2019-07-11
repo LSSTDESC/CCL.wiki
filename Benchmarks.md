@@ -119,3 +119,11 @@ We benchmark the computation of the CMB lensing angular cross-power spectrum wit
 To run these benchmarks, find the file `cl_cmblx_bm.py` and run it by typing `python cl_cmblx_bm.py` in the terminal.
 
 Produced by Sukhdeep Singh (@sukhdeep1989) with small modifications from David Alonso (@damonge) and Elisa Chisari (@elisachisari): `cl_cmblx_bm.py`. 
+
+### Benchmarks for the matter power spectrum and correlation functions in modified gravity
+
+We benchmark the matter power spectrum and the real-space 2-pt correlation functions of cosmic shear, galaxy-galaxy lensing, and galaxy clustering under modifications to GR in the mu / Sigma quasistatic parameterisation. 
+
+For both power spectrum and correlation functions, we benchmark against outputs produced by the ISiTGR code. An older version of the code is available at `https://www.utdallas.edu/~jnd041000/isitgr/`, with the version used to make the benchmarks slated for public release very soon; the above link will be updated when available. Note that ISiTGR is based on CAMB, and therefore we do not expect agreement at 1e-4 level with CCL observables which are produced using CLASS. 
+
+In the case of the correlation functions, we use the same redshift distributions for lens and source bins as in the GR case above (that is, we have two redshift bins as use each as sources and lenses). We also use the forecast errors from the GR case as a guide as to the level at which we require agreement.  
