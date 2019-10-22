@@ -14,7 +14,7 @@ or
 
     `git clone https://github.com/LSSTDESC/CCL.git`
 
-      1. Start up http://jupyter.nersc.gov/](http://jupyter.nersc.gov/)
+      1. Start up [http://jupyter.nersc.gov/](http://jupyter.nersc.gov/)
        
       2. Open your notebook
 ![](https://github.com/LSSTDESC/ComputingInfrastructure/blob/master/images/OpenNotebook.png)
