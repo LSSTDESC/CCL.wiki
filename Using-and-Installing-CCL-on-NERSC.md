@@ -7,23 +7,15 @@
 or
 
 *  Run Example Notebooks
-   * [Set up your NERSC account](https://confluence.slac.stanford.edu/display/LSSTDESC/Using+Jupyter-dev+at+NERSC) by adding DESC jupyter kernels to your environment.  This only needs to be done once.
+   * [Set up your NERSC account](https://confluence.slac.stanford.edu/display/LSSTDESC/Using+Jupyter+at+NERSC) by adding DESC jupyter kernels to your environment.  This only needs to be done once.
 
     `source /global/common/software/lsst/common/miniconda/kernels/setup.sh` 
    * Clone the CCL repo to your NERSC $HOME directory
 
     `git clone https://github.com/LSSTDESC/CCL.git`
-   * Start up jupyter-dev in your web browser.
-     1. Choose either 
-        * The simple notebook editor: [http://jupyter-dev.nersc.gov/](http://jupyter-dev.nersc.gov/) 
-        
-          OR
-        * The more full-featured JupyterLab available by pointing your browser to: 
 
-          `https://jupyter-dev.nersc.gov/user/$USER/lab/tree$HOME`
-
-           Replace $USER with your NERSC username, and $HOME with the full path to your NERSC $HOME directory (e.g `/global/homes/p/pjm43`)
-
+      1. Start up http://jupyter.nersc.gov/](http://jupyter.nersc.gov/)
+       
       2. Open your notebook
 ![](https://github.com/LSSTDESC/ComputingInfrastructure/blob/master/images/OpenNotebook.png)
 
@@ -44,9 +36,7 @@ or
 * `cd doc/ccl_paper`
 * `make apj`
 
-## C Library Installation
-[**OUTDATED**]
-These are old notes for building the C library.  Leaving this here for now.
+## pyccl >= v2.0.1 Installation
 
 0.  If class is not installed already (The last step needs to be done in CCL installation directory). 
 
@@ -59,23 +49,10 @@ These are old notes for building the C library.  Leaving this here for now.
 
     *   `module load gsl/2.1`
     *   `module load cray-fftw`
+    *   `module load cmake`
     *   `module load swig`
     *   `export LDFLAGS+="-L$GSL_DIR/lib -L$FFTW_DIR"`
     *   `export CPPFLAGS+="-I$GSL_DIR/include -I$FFTW_DIR/../include"`
 
-2.  Then you can go to the CCL directory and install CCL in /path/you/choose by running
-    *   `./configure --prefix=/path/you/choose`  
-    *   `make`
-    *   `make install`
+2.  pip install pyccl==2.0.1
 
-3.  Next, do the following to allow your compiled code to call CCL (only need to do once, or write to your .bashrc file):  
-    *   `export LD_LIBRARY_PATH=/path/you/choose/lib:$LD_LIBRARY_PATH`.  
-
-    and add /path/you/choose to LDFLAGS and CPPFLAGS by (pay attention to the space before -L)
-    *   `export LDFLAGS+=" -L/path/you/choose/lib"`
-    *   `export CPPFLAGS+=" -I/path/you/choose/include"`
-
-4.  Now you can compile your code calling CCL, e.g., ./examples/ccl_sample_run.c by   
-    *   `gcc -Wall -Wpedantic -g $CPPFLAGS -std=gnu99 -fPIC examples/ccl_sample_run.c -o examples/ccl_sample_run $LDFLAGS -lgsl -lgslcblas -lm -lccl`    
-
-    and run it.
