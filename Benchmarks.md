@@ -129,3 +129,7 @@ For both power spectrum and correlation functions, we benchmark against outputs 
 In the case of the correlation functions, we use the same redshift distributions for lens and source bins as in the GR case above (that is, we have two redshift bins as use each as sources and lenses). We also use the forecast errors from the GR case as a guide as to the level at which we require agreement. 
 
 Produced by Mustapha Ishak (@mishak) and Cristhian Garcia Quintero (@Cristhian Garcia Quintero)
+
+## Benchmarks for the matter power spectrum and correlation functions in modified gravity
+
+these benchmark files come from the DES 3X2pts likelihood code from CosmoMC/ISITGR. The new files are needed as all the codes and likelihoods have been updated to the most recent version of CAMB  and CosmoMC as released in 2019 and on which ISITGR version 3.1 has been updated.  
