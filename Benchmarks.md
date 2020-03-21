@@ -135,6 +135,6 @@ Produced by Mustapha Ishak (@mishak) and Cristhian Garcia Quintero (@Cristhian G
 #### Higher accuracy mu/Sigma implementation benchmarks
 
 The real-space 2-pt correlation functions xi+/xi- of cosmic shear, galaxy-galaxy lensing, and galaxy clustering under modifications to GR in the mu / Sigma quasi-static parameterisation are benchmarked against outputs from the  
-modified GR DES 3X2pts likelihood code integrated into the most recent ISITGR version 3.1 which is built on modifications to most recent versions of CAMB and CosmoMC from 2019. The code is publicly available from the repository https://github.com/mishakb/ISiTGR. There is an agreement of 10^{-3} for the 3X2pts correlations and 10^{-4}/10^{-5} for the matter power spectrum. 
+modified GR DES 3X2pts likelihood code integrated into the most recent ISITGR version 3.1 which is built on modifications to most recent versions of CAMB and CosmoMC from 2019. The code is publicly available from the repository https://github.com/mishakb/ISiTGR. There is an agreement of 10^{-3} for the 3X2pts correlations and 10^{-5} for the matter power spectrum. 
 
 Produced by Mustapha Ishak (@mishak)
