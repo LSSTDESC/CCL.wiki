@@ -122,6 +122,8 @@ Produced by Sukhdeep Singh (@sukhdeep1989) with small modifications from David A
 
 ### Benchmarks for the matter power spectrum and correlation functions in modified gravity
 
+#### mu/Sigma implementation benchamrks
+
 We benchmark the matter power spectrum and the real-space 2-pt correlation functions of cosmic shear, galaxy-galaxy lensing, and galaxy clustering under modifications to GR in the mu / Sigma quasistatic parameterisation. 
 
 For both power spectrum and correlation functions, we benchmark against outputs produced by the new version 3.0 of ISiTGR code (Integrated Software in Testing General Relativity (ISiTGR) which runs on the software CAMB and CosmoMC.) The code is publicly available from the repository https://github.com/mishakb/ISiTGR. Note that ISiTGR is based on CAMB, and therefore we do not expect agreement at 1e-4 level with CCL observables which are produced using CLASS. This is also consistent with other benchmarks for LCDM of power spectrum and correlation functions compared with codes based on CAMB. 
@@ -130,6 +132,9 @@ In the case of the correlation functions, we use the same redshift distributions
 
 Produced by Mustapha Ishak (@mishak) and Cristhian Garcia Quintero (@Cristhian Garcia Quintero)
 
-## Benchmarks for the matter power spectrum and correlation functions in modified gravity
+#### Higher accuracy mu/Sigma implementation benchmarks
 
-these benchmark files come from the DES 3X2pts likelihood code from CosmoMC/ISITGR. The new files are needed as all the codes and likelihoods have been updated to the most recent version of CAMB  and CosmoMC as released in 2019 and on which ISITGR version 3.1 has been updated.  
+The real-space 2-pt correlation functions xi+/xi- of cosmic shear, galaxy-galaxy lensing, and galaxy clustering under modifications to GR in the mu / Sigma quasi-static parameterisation are benchmarked against outputs from the  
+modified GR DES 3X2pts likelihood code integrated into the most recent ISITGR version 3.1 which is built on modifications to most recent versions of CAMB and CosmoMC from 2019. The code is publicly available from the repository https://github.com/mishakb/ISiTGR. There is an agreement of 10^{-3} for the 3X2pts correlations and 10^{-4}/10^{-5} for the matter power spectrum. 
+
+Produced by Mustapha Ishak (@mishak)
